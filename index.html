@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Weather App</h1>
+    <form id="search-form">
+      <input id="city" type="text" placeholder="Enter a city, e.g. Vijayawada" required>
+      <button type="submit">Search</button>
+    </form>
+    <p id="status" class="status"></p>
+    <section id="result" hidden>
+      <h2 id="place"></h2>
+      <div class="current">
+        <span id="icon" class="icon"></span>
+        <span id="temp" class="temp"></span>
+      </div>
+      <p id="desc"></p>
+      <p id="extra" class="muted"></p>
+      <h3>5-day forecast</h3>
+      <div id="forecast" class="forecast"></div>
+    </section>
+    <ul id="history" class="history"></ul>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
